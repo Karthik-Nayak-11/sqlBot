@@ -1,0 +1,109 @@
+.scope-panel {
+  width: var(--sidebar-width);
+  min-width: var(--sidebar-width);
+  padding: var(--space-xl);
+  border-right: 1px solid var(--border-light);
+  background: var(--surface);
+  overflow-y: auto;
+}
+
+.scope-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  color: var(--text-primary);
+  margin-bottom: var(--space-xl);
+}
+
+.scope-field {
+  margin-bottom: var(--space-lg);
+}
+
+.scope-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: var(--space-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.scope-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-ui);
+  font-size: 14px;
+  color: var(--text-primary);
+  background: var(--surface);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  outline: none;
+}
+
+.scope-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-light);
+}
+
+.scope-input::placeholder {
+  color: var(--text-muted);
+}
+
+.scope-actions {
+  display: flex;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+}
+
+.scope-btn {
+  flex: 1;
+  padding: 8px 16px;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.scope-btn--apply {
+  background: var(--accent);
+  color: var(--text-inverse);
+}
+
+.scope-btn--apply:hover {
+  background: var(--accent-hover);
+}
+
+.scope-btn--clear {
+  background: var(--canvas);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-light);
+}
+
+.scope-btn--clear:hover {
+  background: var(--border-light);
+}
+
+.scope-chip {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: 10px 14px;
+  background: var(--accent-light);
+  border: 1px solid var(--accent-medium);
+  border-radius: var(--radius-md);
+}
+
+.scope-chip-icon {
+  font-size: 14px;
+}
+
+.scope-chip-text {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  line-height: 1.3;
+}

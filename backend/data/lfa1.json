@@ -1,0 +1,245 @@
+[
+  {
+    "mandt": 300,
+    "lifnr": 7000013213,
+    "land1": "CA",
+    "name1": "Z26",
+    "erdat": "2021-11-03T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7000015271,
+    "land1": "CA",
+    "name1": "O15",
+    "erdat": "2021-11-03T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7000016966,
+    "land1": "CA",
+    "name1": "M13",
+    "erdat": "2021-11-03T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7000020757,
+    "land1": "CA",
+    "name1": "J10",
+    "erdat": "2021-11-03T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7000022209,
+    "land1": "CA",
+    "name1": "N14",
+    "erdat": "2021-11-03T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7000026156,
+    "land1": "US",
+    "name1": "K11",
+    "erdat": "2021-11-03T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7000030006,
+    "land1": "CA",
+    "name1": "U21",
+    "erdat": "2021-11-03T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7000032940,
+    "land1": "CA",
+    "name1": "B2",
+    "erdat": "2021-11-03T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7000213290,
+    "land1": "CA",
+    "name1": "X24",
+    "erdat": "2022-03-21T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003196321,
+    "land1": "CA",
+    "name1": "W23",
+    "erdat": "2022-11-11T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003198830,
+    "land1": "CA",
+    "name1": "D4",
+    "erdat": "2022-11-11T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003198849,
+    "land1": "CA",
+    "name1": "E5",
+    "erdat": "2022-11-11T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003198928,
+    "land1": "CA",
+    "name1": "F6",
+    "erdat": "2022-11-11T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003199355,
+    "land1": "CA",
+    "name1": "G7",
+    "erdat": "2022-11-11T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003201551,
+    "land1": "CA",
+    "name1": "R18",
+    "erdat": "2022-11-11T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003202125,
+    "land1": "CA",
+    "name1": "S19",
+    "erdat": "2022-11-11T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003203652,
+    "land1": "CA",
+    "name1": "Q17",
+    "erdat": "2022-11-11T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003203745,
+    "land1": "CA",
+    "name1": "L12",
+    "erdat": "2022-11-11T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003204531,
+    "land1": "CA",
+    "name1": "V22",
+    "erdat": "2022-11-11T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003204813,
+    "land1": "CA",
+    "name1": "A1",
+    "erdat": "2022-11-11T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003204990,
+    "land1": "CA",
+    "name1": "H8",
+    "erdat": "2022-11-11T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003205015,
+    "land1": "CA",
+    "name1": "C3",
+    "erdat": "2022-11-11T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003255948,
+    "land1": "US",
+    "name1": "I9",
+    "erdat": "2022-11-12T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003289842,
+    "land1": "US",
+    "name1": "Y25",
+    "erdat": "2022-11-12T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003299240,
+    "land1": "CA",
+    "name1": "A27",
+    "erdat": "2022-11-12T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003436338,
+    "land1": "CA",
+    "name1": "P16",
+    "erdat": "2022-12-30T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  },
+  {
+    "mandt": 300,
+    "lifnr": 7003868862,
+    "land1": "CA",
+    "name1": "T20",
+    "erdat": "2023-02-22T00:00:00.000",
+    "ernam": "NAME_A",
+    "celonis_change_date": "2024-03-05T07:21:30.662"
+  }
+]

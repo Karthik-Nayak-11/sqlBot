@@ -1,0 +1,24 @@
+[
+  {
+    "mandt": 300,
+    "kurst": "INR",
+    "fcurr": "INR",
+    "tcurr": "USD",
+    "gdatu": "2025-03-25 00:00:00",
+    "ffact": 0,
+    "tfact": 0,
+    "abwct": null,
+    "abwga": null
+  },
+  {
+    "mandt": 300,
+    "kurst": "USD",
+    "fcurr": "USD",
+    "tcurr": "INR",
+    "gdatu": "2025-03-25 00:00:00",
+    "ffact": 0,
+    "tfact": 0,
+    "abwct": null,
+    "abwga": null
+  }
+]

@@ -1,0 +1,3570 @@
+{
+  "ap_bseg_open": {
+    "source_file": "AP_BSEG_OPEN.xlsx",
+    "row_count": 8,
+    "columns": [
+      {
+        "name": "num",
+        "type": "int64",
+        "sample_values": [
+          "1",
+          "1",
+          "1"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "mandt",
+        "type": "int64",
+        "sample_values": [
+          "300",
+          "300",
+          "300"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bukrs",
+        "type": "object",
+        "sample_values": [
+          "AC33",
+          "AC33",
+          "AC33"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "supplier_number",
+        "type": "int64",
+        "sample_values": [
+          "7000022209",
+          "7000022209",
+          "7003255948"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "augbl",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 8
+      },
+      {
+        "name": "gjahr",
+        "type": "int64",
+        "sample_values": [
+          "2024",
+          "2024",
+          "2025"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bschl",
+        "type": "int64",
+        "sample_values": [
+          "31",
+          "31",
+          "31"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "shkzg",
+        "type": "object",
+        "sample_values": [
+          "H",
+          "H",
+          "H"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "mwskz",
+        "type": "object",
+        "sample_values": [
+          "I1",
+          "I1",
+          "I1"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "invoice_number",
+        "type": "int64",
+        "sample_values": [
+          "5701122334",
+          "5709988776",
+          "5700237846"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "buzei",
+        "type": "int64",
+        "sample_values": [
+          "1",
+          "1",
+          "1"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zfbdt",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2025-01-06 00:00:00",
+          "2025-01-08 00:00:00",
+          "2025-01-18 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "augdt",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 8
+      },
+      {
+        "name": "dmbe2",
+        "type": "float64",
+        "sample_values": [
+          "324556.43",
+          "546876.475",
+          "143100.5"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "total_invoice_value",
+        "type": "float64",
+        "sample_values": [
+          "324556.43",
+          "546876.475",
+          "143100.5"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "skfbt_converted",
+        "type": "float64",
+        "sample_values": [
+          "324556.43",
+          "546876.475",
+          "143100.5"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "wskto_converted",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "mwsts",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "wmwst",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bdiff",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bdif2",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "projn",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 8
+      },
+      {
+        "name": "aufnr",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 8
+      },
+      {
+        "name": "anln1",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 8
+      },
+      {
+        "name": "anln2",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 8
+      },
+      {
+        "name": "ebeln",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 8
+      },
+      {
+        "name": "ebelp",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "saknr",
+        "type": "int64",
+        "sample_values": [
+          "455000",
+          "455000",
+          "455000"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "hkont",
+        "type": "int64",
+        "sample_values": [
+          "455000",
+          "455000",
+          "455000"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "fkont",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zterm",
+        "type": "object",
+        "sample_values": [
+          "NT120",
+          "NT120",
+          "NT120"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zbd1t",
+        "type": "int64",
+        "sample_values": [
+          "120",
+          "120",
+          "120"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zbd2t",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zbd3t",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zbd1p",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zbd2p",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "sknto",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "wskto",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zlspr",
+        "type": "object",
+        "sample_values": [
+          "R",
+          "R",
+          "R"
+        ],
+        "null_count": 2
+      },
+      {
+        "name": "bvtyp",
+        "type": "float64",
+        "sample_values": [
+          "1.0",
+          "1.0",
+          "1.0"
+        ],
+        "null_count": 2
+      },
+      {
+        "name": "rebzg",
+        "type": "float64",
+        "sample_values": [
+          "5701786507.0",
+          "5701786507.0",
+          "5700028037.0"
+        ],
+        "null_count": 5
+      },
+      {
+        "name": "rebzj",
+        "type": "int64",
+        "sample_values": [
+          "2024",
+          "2024",
+          "2025"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "rebzz",
+        "type": "int64",
+        "sample_values": [
+          "1",
+          "1",
+          "1"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "samnr",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "landl",
+        "type": "object",
+        "sample_values": [
+          "US"
+        ],
+        "null_count": 7
+      },
+      {
+        "name": "anfbj",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "vbund",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 8
+      },
+      {
+        "name": "rebzt",
+        "type": "object",
+        "sample_values": [
+          "G",
+          "G",
+          "G"
+        ],
+        "null_count": 5
+      },
+      {
+        "name": "qsznr",
+        "type": "int64",
+        "sample_values": [
+          "1",
+          "1",
+          "1"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "qsfbt",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "projk",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "aufpl",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "aplzl",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "xragl",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 8
+      },
+      {
+        "name": "uzawe",
+        "type": "object",
+        "sample_values": [
+          "W",
+          "W",
+          "W"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "lnran",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "kzbtr",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "pswsl",
+        "type": "object",
+        "sample_values": [
+          "CAD",
+          "CAD",
+          "USD"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zekkn",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "prctr",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 8
+      },
+      {
+        "name": "dtws1",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "dtws2",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "dtws3",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "dtws4",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ppdif2",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ppdif3",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "penlc1",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "penlc2",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "penlc3",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "penfc",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "pendays",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "kblpos",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "auggj",
+        "type": "int64",
+        "sample_values": [
+          "2024",
+          "2024",
+          "2025"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "case_type",
+        "type": "object",
+        "sample_values": [
+          "MM_POSTED",
+          "MM_POSTED",
+          "MM_POSTED"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "cashdiscount20",
+        "type": "int64",
+        "sample_values": [
+          "10",
+          "10",
+          "12"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "cashdiscount10",
+        "type": "int64",
+        "sample_values": [
+          "8",
+          "8",
+          "8"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "cashdiscount05",
+        "type": "int64",
+        "sample_values": [
+          "5",
+          "5",
+          "5"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "penalty",
+        "type": "float64",
+        "sample_values": [
+          "0.5",
+          "0.5",
+          "0.5"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "celonis_change_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2025-03-29 19:40:38.355000",
+          "2025-03-29 19:40:38.355000",
+          "2025-03-29 19:40:38.355000"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "case_key",
+        "type": "object",
+        "sample_values": [
+          "300AC3357011223342024001",
+          "300AC3357099887762024001",
+          "300AC3357002378462025001"
+        ],
+        "null_count": 0
+      }
+    ]
+  },
+  "ap_rseg": {
+    "source_file": "AP_RSEG.xlsx",
+    "row_count": 243,
+    "columns": [
+      {
+        "name": "mandt",
+        "type": "int64",
+        "sample_values": [
+          "300",
+          "300",
+          "300"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "belnr",
+        "type": "int64",
+        "sample_values": [
+          "5700028038",
+          "5700028039",
+          "5700028040"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "gjahr",
+        "type": "int64",
+        "sample_values": [
+          "2025",
+          "2025",
+          "2025"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "buzei",
+        "type": "int64",
+        "sample_values": [
+          "1",
+          "1",
+          "1"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "lfbnr",
+        "type": "float64",
+        "sample_values": [
+          "6000003864.0",
+          "6000003864.0",
+          "6000470114.0"
+        ],
+        "null_count": 240
+      },
+      {
+        "name": "lfgja",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "lfpos",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "shkzg",
+        "type": "object",
+        "sample_values": [
+          "S",
+          "S",
+          "S"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "spgrm",
+        "type": "object",
+        "sample_values": [
+          "X",
+          "X",
+          "X"
+        ],
+        "null_count": 207
+      },
+      {
+        "name": "wrbtr",
+        "type": "float64",
+        "sample_values": [
+          "2364.0",
+          "1951.5",
+          "7668.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "menge",
+        "type": "float64",
+        "sample_values": [
+          "2364.0",
+          "6.0",
+          "720.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "ebeln_ekpo",
+        "type": "object",
+        "sample_values": [
+          "V411655984",
+          "V411655984",
+          "V411655984"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ebelp_ekpo",
+        "type": "int64",
+        "sample_values": [
+          "1",
+          "1",
+          "1"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bukrs_ekpo",
+        "type": "object",
+        "sample_values": [
+          "AC33",
+          "AC33",
+          "AC33"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "netpr_ekpo",
+        "type": "float64",
+        "sample_values": [
+          "1.0",
+          "325.25",
+          "10.65"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "netwr_ekpo",
+        "type": "float64",
+        "sample_values": [
+          "1576.0",
+          "3252.5",
+          "7668.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "matnr_ekpo",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 243
+      },
+      {
+        "name": "werks_ekpo",
+        "type": "object",
+        "sample_values": [
+          "A003",
+          "A016",
+          "A273"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "zterm_ekko",
+        "type": "object",
+        "sample_values": [
+          "NT43",
+          "N120",
+          "NT35"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "waers_ekko",
+        "type": "object",
+        "sample_values": [
+          "CAD",
+          "CAD",
+          "USD"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "supplier_number",
+        "type": "float64",
+        "sample_values": [
+          "7000015271.0",
+          "7000032940.0",
+          "7003289842.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "bedat_ekko",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-04-18 00:00:00",
+          "2023-05-10 00:00:00",
+          "2023-05-27 00:00:00"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "case_key",
+        "type": "object",
+        "sample_values": [
+          "300AC3357000280382025001",
+          "300AC3357000280392025001",
+          "300AC3357000280402025001"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "celonis_change_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2025-05-21 07:22:50.243000",
+          "2025-05-21 07:22:50.243000",
+          "2025-05-21 07:22:50.243000"
+        ],
+        "null_count": 0
+      }
+    ]
+  },
+  "ar_ageing_sheet1_1": {
+    "source_file": "AR_Ageing_Sheet1 (1).xlsx",
+    "row_count": 5,
+    "columns": [
+      {
+        "name": "ageing",
+        "type": "object",
+        "sample_values": [
+          "1-7 Days",
+          "15-30 Days",
+          "30-75 Days"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "invoices",
+        "type": "int64",
+        "sample_values": [
+          "489",
+          "357",
+          "421"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "invoice_value",
+        "type": "int64",
+        "sample_values": [
+          "677000",
+          "578000",
+          "733000"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "celonis_change_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2025-05-15 17:55:17.973000",
+          "2025-05-15 17:55:17.973000",
+          "2025-05-15 17:55:17.973000"
+        ],
+        "null_count": 0
+      }
+    ]
+  },
+  "ap_bkpf": {
+    "source_file": "Ap BKPF.xlsx",
+    "row_count": 117,
+    "columns": [
+      {
+        "name": "mandt",
+        "type": "int64",
+        "sample_values": [
+          "300",
+          "300",
+          "300"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bukrs",
+        "type": "object",
+        "sample_values": [
+          "AC33",
+          "AC33",
+          "AC33"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "belnr",
+        "type": "int64",
+        "sample_values": [
+          "5700028037",
+          "5700028038",
+          "5700028039"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "gjahr",
+        "type": "int64",
+        "sample_values": [
+          "2023",
+          "2025",
+          "2025"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "blart",
+        "type": "object",
+        "sample_values": [
+          "RE",
+          "RE",
+          "RE"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bldat",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-11-17 00:00:00",
+          "2025-02-01 00:00:00",
+          "2025-02-05 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "cpudt",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-11-28 00:00:00",
+          "2025-02-02 00:00:00",
+          "2025-02-06 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "cputm",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "1970-01-01 00:00:00",
+          "1970-01-01 00:00:00",
+          "1970-01-01 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "budat",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-11-28 00:00:00",
+          "2025-02-04 00:00:00",
+          "2025-02-08 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "monat",
+        "type": "float64",
+        "sample_values": [
+          "11.0",
+          "12.0",
+          "11.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "aedat",
+        "type": "object",
+        "sample_values": [
+          "Fri Dec 01 00:00:00 UTC 2023",
+          "Fri Dec 01 00:00:00 UTC 2023",
+          "Tue Aug 15 00:00:00 UTC 2023"
+        ],
+        "null_count": 108
+      },
+      {
+        "name": "usnam",
+        "type": "int64",
+        "sample_values": [
+          "11392395",
+          "11373578",
+          "11373579"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "waers",
+        "type": "object",
+        "sample_values": [
+          "USD",
+          "USD",
+          "USD"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "kursf",
+        "type": "float64",
+        "sample_values": [
+          "1.3577",
+          "1.3577",
+          "1.3577"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "glvor",
+        "type": "object",
+        "sample_values": [
+          "RMRP",
+          "RMRP",
+          "RMRP"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "awtyp",
+        "type": "object",
+        "sample_values": [
+          "RMRP",
+          "RMRP",
+          "RMRP"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "awkey",
+        "type": "int64",
+        "sample_values": [
+          "57092018622023",
+          "57000280382025",
+          "57000280392025"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "hwaer",
+        "type": "object",
+        "sample_values": [
+          "CAD",
+          "CAD",
+          "CAD"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "hwae2",
+        "type": "object",
+        "sample_values": [
+          "USD",
+          "USD",
+          "USD"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "kurs2",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.73459"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "basw2",
+        "type": "float64",
+        "sample_values": [
+          "1.0",
+          "1.0",
+          "1.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "umrd2",
+        "type": "float64",
+        "sample_values": [
+          "3.0",
+          "3.0",
+          "3.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "curt2",
+        "type": "float64",
+        "sample_values": [
+          "30.0",
+          "30.0",
+          "30.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "kuty2",
+        "type": "object",
+        "sample_values": [
+          "M",
+          "M",
+          "M"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "xsnet",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 117
+      },
+      {
+        "name": "xstov",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 117
+      },
+      {
+        "name": "xmwst",
+        "type": "object",
+        "sample_values": [
+          "X",
+          "X",
+          "X"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "doccat",
+        "type": "object",
+        "sample_values": [
+          "INVREC",
+          "INVREC",
+          "INVREC"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "kurst",
+        "type": "object",
+        "sample_values": [
+          "M",
+          "M",
+          "M"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "celonis_change_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2025-05-21 06:27:55.080000",
+          "2025-05-21 06:27:55.080000",
+          "2025-05-21 06:27:55.080000"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "posting_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-11-28 00:00:00",
+          "2025-02-04 00:00:00",
+          "2025-02-08 00:00:00"
+        ],
+        "null_count": 0
+      }
+    ]
+  },
+  "ap_bseg": {
+    "source_file": "Ap BSEG.xlsx",
+    "row_count": 134,
+    "columns": [
+      {
+        "name": "num_1",
+        "type": "int64",
+        "sample_values": [
+          "1",
+          "1",
+          "1"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "num",
+        "type": "int64",
+        "sample_values": [
+          "1",
+          "1",
+          "1"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "mandt",
+        "type": "int64",
+        "sample_values": [
+          "300",
+          "300",
+          "300"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bukrs",
+        "type": "object",
+        "sample_values": [
+          "AC33",
+          "AC33",
+          "AC33"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "supplier_number",
+        "type": "int64",
+        "sample_values": [
+          "7003255948",
+          "7003255948",
+          "7003255948"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "augbl",
+        "type": "float64",
+        "sample_values": [
+          "1300720009.0",
+          "1300720009.0",
+          "1300720009.0"
+        ],
+        "null_count": 18
+      },
+      {
+        "name": "gjahr",
+        "type": "int64",
+        "sample_values": [
+          "2023",
+          "2023",
+          "2023"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bschl",
+        "type": "int64",
+        "sample_values": [
+          "31",
+          "31",
+          "31"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "shkzg",
+        "type": "object",
+        "sample_values": [
+          "H",
+          "H",
+          "H"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "mwskz",
+        "type": "object",
+        "sample_values": [
+          "I1",
+          "I1",
+          "I1"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "invoice_number",
+        "type": "int64",
+        "sample_values": [
+          "5700028037",
+          "5700028037",
+          "5700028037"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "buzei",
+        "type": "int64",
+        "sample_values": [
+          "1",
+          "2",
+          "3"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zfbdt",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-10-31 00:00:00",
+          "2023-11-02 00:00:00",
+          "2023-11-03 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "augdt",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-12-20 00:00:00",
+          "2023-12-20 00:00:00",
+          "2023-12-20 00:00:00"
+        ],
+        "null_count": 23
+      },
+      {
+        "name": "dmbe2",
+        "type": "float64",
+        "sample_values": [
+          "43100.5",
+          "40000.5",
+          "123100.5"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "total_invoice_value",
+        "type": "float64",
+        "sample_values": [
+          "43100.5",
+          "40000.5",
+          "123100.5"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "skfbt_converted",
+        "type": "float64",
+        "sample_values": [
+          "43100.5",
+          "40000.5",
+          "123100.5"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "wskto_converted",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "mwsts",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "wmwst",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "bdiff",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "bdif2",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "projn",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 134
+      },
+      {
+        "name": "aufnr",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 134
+      },
+      {
+        "name": "anln1",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 134
+      },
+      {
+        "name": "anln2",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 134
+      },
+      {
+        "name": "ebeln",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 134
+      },
+      {
+        "name": "ebelp",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "saknr",
+        "type": "float64",
+        "sample_values": [
+          "455000.0",
+          "455000.0",
+          "455000.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "hkont",
+        "type": "float64",
+        "sample_values": [
+          "455000.0",
+          "455000.0",
+          "455000.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "fkont",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "zterm",
+        "type": "object",
+        "sample_values": [
+          "NT90",
+          "NT90",
+          "NT90"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zbd1t",
+        "type": "int64",
+        "sample_values": [
+          "90",
+          "90",
+          "90"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zbd2t",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zbd3t",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zbd1p",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "zbd2p",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "sknto",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "wskto",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "zlspr",
+        "type": "object",
+        "sample_values": [
+          "R",
+          "R",
+          "R"
+        ],
+        "null_count": 100
+      },
+      {
+        "name": "bvtyp",
+        "type": "float64",
+        "sample_values": [
+          "1.0",
+          "1.0",
+          "1.0"
+        ],
+        "null_count": 64
+      },
+      {
+        "name": "rebzg",
+        "type": "float64",
+        "sample_values": [
+          "5700240008.0",
+          "5700084039.0",
+          "5700084039.0"
+        ],
+        "null_count": 121
+      },
+      {
+        "name": "rebzz",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "samnr",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "landl",
+        "type": "object",
+        "sample_values": [
+          "US",
+          "US",
+          "US"
+        ],
+        "null_count": 120
+      },
+      {
+        "name": "anfbj",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "vbund",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 134
+      },
+      {
+        "name": "rebzt",
+        "type": "object",
+        "sample_values": [
+          "G",
+          "G",
+          "G"
+        ],
+        "null_count": 121
+      },
+      {
+        "name": "qsznr",
+        "type": "float64",
+        "sample_values": [
+          "1.0",
+          "1.0",
+          "1.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "qsfbt",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "projk",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "aufpl",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "aplzl",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "xragl",
+        "type": "object",
+        "sample_values": [
+          "X",
+          "X",
+          "X"
+        ],
+        "null_count": 130
+      },
+      {
+        "name": "uzawe",
+        "type": "object",
+        "sample_values": [
+          "W",
+          "W",
+          "W"
+        ],
+        "null_count": 67
+      },
+      {
+        "name": "kzbtr",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "lnran",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "pswsl",
+        "type": "object",
+        "sample_values": [
+          "USD",
+          "USD",
+          "USD"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "zekkn",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "prctr",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 134
+      },
+      {
+        "name": "dtws1",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "dtws2",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "dtws3",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "dtws4",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "ppdif2",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "ppdif3",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "penlc1",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "penlc2",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "penlc3",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "penfc",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "pendays",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "kblpos",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "auggj",
+        "type": "float64",
+        "sample_values": [
+          "2023.0",
+          "2023.0",
+          "2023.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "case_type",
+        "type": "object",
+        "sample_values": [
+          "MM_POSTED",
+          "MM_POSTED",
+          "MM_POSTED"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "cashdiscount20",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "cashdiscount10",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "cashdiscount05",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "penalty",
+        "type": "float64",
+        "sample_values": [
+          "0.5",
+          "0.5",
+          "0.5"
+        ],
+        "null_count": 56
+      },
+      {
+        "name": "case_key",
+        "type": "object",
+        "sample_values": [
+          "300AC3357000280372023001",
+          "300AC3357000280372023002",
+          "300AC3357000280372023003"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zbd1t_duplicate",
+        "type": "int64",
+        "sample_values": [
+          "90",
+          "90",
+          "90"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "po_pt",
+        "type": "float64",
+        "sample_values": [
+          "120.0",
+          "120.0",
+          "120.0"
+        ],
+        "null_count": 74
+      },
+      {
+        "name": "vendor_master_pt",
+        "type": "float64",
+        "sample_values": [
+          "90.0",
+          "90.0",
+          "90.0"
+        ],
+        "null_count": 79
+      },
+      {
+        "name": "better_pt_available",
+        "type": "object",
+        "sample_values": [
+          "No",
+          "No",
+          "No"
+        ],
+        "null_count": 27
+      },
+      {
+        "name": "recommended_payment_term",
+        "type": "float64",
+        "sample_values": [
+          "75.0",
+          "75.0",
+          "75.0"
+        ],
+        "null_count": 92
+      },
+      {
+        "name": "wrbtr_converted_duplicate",
+        "type": "float64",
+        "sample_values": [
+          "43100.5",
+          "40000.5",
+          "123100.5"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "opportunity_value",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "test",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 134
+      },
+      {
+        "name": "test2",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 105
+      },
+      {
+        "name": "celonis_change_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2025-05-22 07:58:27.609000",
+          "2025-05-22 07:58:27.609000",
+          "2025-05-22 07:58:27.609000"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "case_key_1",
+        "type": "object",
+        "sample_values": [
+          "300AC3357000280372023001",
+          "300AC3357000280372023002",
+          "300AC3357000280372023003"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "recommended_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-12-22 00:00:00",
+          "2023-12-23 00:00:00",
+          "2023-12-24 00:00:00"
+        ],
+        "null_count": 92
+      }
+    ]
+  },
+  "eban": {
+    "source_file": "EBAN.xlsx",
+    "row_count": 75,
+    "columns": [
+      {
+        "name": "mandt",
+        "type": "int64",
+        "sample_values": [
+          "300",
+          "300",
+          "300"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "banfn",
+        "type": "int64",
+        "sample_values": [
+          "2100181589",
+          "2100200819",
+          "2100205095"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bnfpo",
+        "type": "int64",
+        "sample_values": [
+          "30",
+          "10",
+          "10"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bsart",
+        "type": "object",
+        "sample_values": [
+          "ABCA",
+          "ABCA",
+          "ABCA"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bstyp",
+        "type": "object",
+        "sample_values": [
+          "B",
+          "B",
+          "B"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "frgzu",
+        "type": "object",
+        "sample_values": [
+          "X"
+        ],
+        "null_count": 74
+      },
+      {
+        "name": "ernam",
+        "type": "object",
+        "sample_values": [
+          "H_BATCH",
+          "H_BATCH",
+          "H_BATCH"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "erdat",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-01-04 00:00:00",
+          "2023-01-17 00:00:00",
+          "2023-01-26 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ekgrp",
+        "type": "object",
+        "sample_values": [
+          "SPD",
+          "SPD",
+          "SPD"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "werks",
+        "type": "object",
+        "sample_values": [
+          "A049",
+          "A016",
+          "A049"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ebeln",
+        "type": "object",
+        "sample_values": [
+          "V411306348",
+          "V411327955",
+          "V411345464"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ebelp",
+        "type": "int64",
+        "sample_values": [
+          "3",
+          "1",
+          "1"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "badat",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-01-04 00:00:00",
+          "2023-01-13 00:00:00",
+          "2023-01-16 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "frgdt",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-01-04 00:00:00",
+          "2023-01-17 00:00:00",
+          "2023-01-26 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "celonis_change_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2024-03-26 10:15:44.290000",
+          "2024-03-26 10:15:44.290000",
+          "2024-03-26 10:15:44.290000"
+        ],
+        "null_count": 0
+      }
+    ]
+  },
+  "ekbe_2": {
+    "source_file": "EKBE (2).xlsx",
+    "row_count": 1227,
+    "columns": [
+      {
+        "name": "mandt",
+        "type": "int64",
+        "sample_values": [
+          "300",
+          "300",
+          "300"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ebeln",
+        "type": "object",
+        "sample_values": [
+          "V411840672",
+          "V411871692",
+          "V411871692"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ebelp",
+        "type": "int64",
+        "sample_values": [
+          "2",
+          "1",
+          "1"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "vgabe",
+        "type": "int64",
+        "sample_values": [
+          "2",
+          "2",
+          "2"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zekkn",
+        "type": "int64",
+        "sample_values": [
+          "1",
+          "1",
+          "1"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "shkzg",
+        "type": "object",
+        "sample_values": [
+          "S",
+          "S",
+          "S"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "cpudt",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-12-01 00:00:00",
+          "2023-11-06 00:00:00",
+          "2023-11-06 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "cputm",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "1970-01-01 16:32:40",
+          "1970-01-01 19:02:15",
+          "1970-01-01 19:04:19"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ernam",
+        "type": "object",
+        "sample_values": [
+          "11392395",
+          "11392395",
+          "11392395"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "menge",
+        "type": "float64",
+        "sample_values": [
+          "0.0",
+          "0.0",
+          "0.0"
+        ],
+        "null_count": 0
+      }
+    ]
+  },
+  "ekko": {
+    "source_file": "EKKO.xlsx",
+    "row_count": 43,
+    "columns": [
+      {
+        "name": "mandt",
+        "type": "int64",
+        "sample_values": [
+          "300",
+          "300",
+          "300"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ebeln",
+        "type": "object",
+        "sample_values": [
+          "4800033282",
+          "V411306348",
+          "V411327955"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bukrs",
+        "type": "object",
+        "sample_values": [
+          "AC33",
+          "AC33",
+          "AC33"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "submitdate",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-01-06 13:01:49",
+          "2023-01-17 17:41:28",
+          "2023-01-18 14:52:23"
+        ],
+        "null_count": 17
+      },
+      {
+        "name": "ordereddate",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-01-06 13:02:06",
+          "2023-01-17 18:21:13",
+          "2023-01-26 10:07:32"
+        ],
+        "null_count": 17
+      },
+      {
+        "name": "createdate",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-01-06 13:01:35",
+          "2023-01-12 22:18:40",
+          "2023-01-16 18:14:32"
+        ],
+        "null_count": 17
+      },
+      {
+        "name": "bstyp",
+        "type": "object",
+        "sample_values": [
+          "F",
+          "F",
+          "F"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bsart",
+        "type": "object",
+        "sample_values": [
+          "ABC7",
+          "ABC4",
+          "ABC4"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "aedat",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-03-23 00:00:00",
+          "2023-01-06 00:00:00",
+          "2023-01-17 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ernam",
+        "type": "object",
+        "sample_values": [
+          "FTCPFP01",
+          "H_BATCH",
+          "H_BATCH"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ekorg",
+        "type": "int64",
+        "sample_values": [
+          "3220",
+          "3220",
+          "3220"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ekorg_text",
+        "type": "object",
+        "sample_values": [
+          "AC33 Indirects",
+          "AC33 Indirects",
+          "AC33 Indirects"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "waers",
+        "type": "object",
+        "sample_values": [
+          "CAD",
+          "CAD",
+          "USD"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "lifnr",
+        "type": "int64",
+        "sample_values": [
+          "7003204990",
+          "7003198928",
+          "7000026156"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "wkurs",
+        "type": "float64",
+        "sample_values": [
+          "1.0",
+          "1.0",
+          "1.34329"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zterm",
+        "type": "object",
+        "sample_values": [
+          "NT60",
+          "NT30",
+          "NT90"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zbd1t",
+        "type": "int64",
+        "sample_values": [
+          "60",
+          "30",
+          "90"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zbd2t",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "zbd3t",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ekgrp",
+        "type": "object",
+        "sample_values": [
+          "225",
+          "SPD",
+          "SPD"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bedat",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-03-23 00:00:00",
+          "2023-01-06 00:00:00",
+          "2023-01-17 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "procstat",
+        "type": "int64",
+        "sample_values": [
+          "5",
+          "5",
+          "5"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "frgzu",
+        "type": "object",
+        "sample_values": [
+          "XXXXXX",
+          "XXXXXX",
+          "XXXXXX"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "frgke",
+        "type": "int64",
+        "sample_values": [
+          "2",
+          "2",
+          "2"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "frggr",
+        "type": "int64",
+        "sample_values": [
+          "61",
+          "61",
+          "61"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "celonis_change_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2024-03-20 07:10:02.527000",
+          "2024-03-20 07:10:02.527000",
+          "2024-03-20 07:10:02.527000"
+        ],
+        "null_count": 0
+      }
+    ]
+  },
+  "ekpo": {
+    "source_file": "EKPO.xlsx",
+    "row_count": 75,
+    "columns": [
+      {
+        "name": "ebeln",
+        "type": "object",
+        "sample_values": [
+          "4800033282",
+          "V411306348",
+          "V411327955"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ebelp",
+        "type": "int64",
+        "sample_values": [
+          "10",
+          "3",
+          "1"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "mandt",
+        "type": "int64",
+        "sample_values": [
+          "300",
+          "300",
+          "300"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "aedat",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-03-23 00:00:00",
+          "2023-09-14 00:00:00",
+          "2023-01-17 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bukrs",
+        "type": "object",
+        "sample_values": [
+          "AC33",
+          "AC33",
+          "AC33"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "werks",
+        "type": "object",
+        "sample_values": [
+          "A130",
+          "A049",
+          "A016"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ktpnr",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "banfn",
+        "type": "int64",
+        "sample_values": [
+          "2100350053",
+          "2100181589",
+          "2100200819"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bnfpo",
+        "type": "int64",
+        "sample_values": [
+          "10",
+          "30",
+          "10"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "netwr",
+        "type": "float64",
+        "sample_values": [
+          "50000.0",
+          "19600.0",
+          "226876.0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "netwr_converted",
+        "type": "float64",
+        "sample_values": [
+          "33590.5",
+          "13695.5",
+          "209876.18132"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "netpr",
+        "type": "float64",
+        "sample_values": [
+          "1.0",
+          "1.0",
+          "1.0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "netpr_converted",
+        "type": "float64",
+        "sample_values": [
+          "0.67181",
+          "0.69875",
+          "0.92507"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "loekz",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 75
+      },
+      {
+        "name": "matkl",
+        "type": "object",
+        "sample_values": [
+          "E778014",
+          "B683001",
+          "B678017"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "matnr",
+        "type": "int64",
+        "sample_values": [
+          "320006016",
+          "320006030",
+          "310005002"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "menge",
+        "type": "float64",
+        "sample_values": [
+          "50000.0",
+          "19600.0",
+          "226876.0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "meins",
+        "type": "object",
+        "sample_values": [
+          "EA",
+          "EA",
+          "EA"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bpumz",
+        "type": "int64",
+        "sample_values": [
+          "1",
+          "1",
+          "1"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bpumn",
+        "type": "int64",
+        "sample_values": [
+          "1",
+          "1",
+          "1"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "mtart",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 75
+      },
+      {
+        "name": "celonis_change_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2024-03-20 06:58:00.124000",
+          "2024-03-20 06:58:00.124000",
+          "2024-03-20 06:58:00.124000"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "case_key",
+        "type": "object",
+        "sample_values": [
+          "300480003328200010",
+          "300V41130634800003",
+          "300V41132795500001"
+        ],
+        "null_count": 0
+      }
+    ]
+  },
+  "lfa1": {
+    "source_file": "LFA1.xlsx",
+    "row_count": 27,
+    "columns": [
+      {
+        "name": "mandt",
+        "type": "int64",
+        "sample_values": [
+          "300",
+          "300",
+          "300"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "lifnr",
+        "type": "int64",
+        "sample_values": [
+          "7000013213",
+          "7000015271",
+          "7000016966"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "land1",
+        "type": "object",
+        "sample_values": [
+          "CA",
+          "CA",
+          "CA"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "name1",
+        "type": "object",
+        "sample_values": [
+          "Z26",
+          "O15",
+          "M13"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "erdat",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2021-11-03 00:00:00",
+          "2021-11-03 00:00:00",
+          "2021-11-03 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ernam",
+        "type": "object",
+        "sample_values": [
+          "NAME_A",
+          "NAME_A",
+          "NAME_A"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "celonis_change_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2024-03-05 07:21:30.662000",
+          "2024-03-05 07:21:30.662000",
+          "2024-03-05 07:21:30.662000"
+        ],
+        "null_count": 0
+      }
+    ]
+  },
+  "p2p_cdhdr_cdpos": {
+    "source_file": "P2P_CDHDR_CDPOS.xlsx",
+    "row_count": 345,
+    "columns": [
+      {
+        "name": "mandant",
+        "type": "int64",
+        "sample_values": [
+          "300",
+          "300",
+          "300"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "fname",
+        "type": "object",
+        "sample_values": [
+          "AEDAT",
+          "AEDAT",
+          "AEDAT"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "tabname",
+        "type": "object",
+        "sample_values": [
+          "EKPO",
+          "EKPO",
+          "EKPO"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "tabkey",
+        "type": "object",
+        "sample_values": [
+          "300V41157783100001",
+          "300V41165685600001",
+          "300V41171680800001"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "value_old",
+        "type": "object",
+        "sample_values": [
+          "20230528",
+          "20230711",
+          "20230810"
+        ],
+        "null_count": 188
+      },
+      {
+        "name": "value_new",
+        "type": "object",
+        "sample_values": [
+          "20230630",
+          "20231030",
+          "20230822"
+        ],
+        "null_count": 33
+      },
+      {
+        "name": "eventtime",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-06-30 17:06:25",
+          "2023-10-30 17:34:05",
+          "2023-08-22 01:44:55"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "changenr",
+        "type": "int64",
+        "sample_values": [
+          "287568387",
+          "371795318",
+          "310478720"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "chngind",
+        "type": "object",
+        "sample_values": [
+          "U",
+          "U",
+          "U"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "tcode",
+        "type": "object",
+        "sample_values": [
+          "ME22N",
+          "ME22N",
+          "ME22N"
+        ],
+        "null_count": 313
+      },
+      {
+        "name": "objectclas",
+        "type": "object",
+        "sample_values": [
+          "EINKBELEG",
+          "EINKBELEG",
+          "EINKBELEG"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "objectid",
+        "type": "object",
+        "sample_values": [
+          "V411577831",
+          "V411656856",
+          "V411716808"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "username",
+        "type": "object",
+        "sample_values": [
+          "H_BATCH",
+          "H_BATCH",
+          "H_BATCH"
+        ],
+        "null_count": 0
+      }
+    ]
+  },
+  "tcurf": {
+    "source_file": "TCURF.xlsx",
+    "row_count": 2,
+    "columns": [
+      {
+        "name": "mandt",
+        "type": "int64",
+        "sample_values": [
+          "300",
+          "300"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "kurst",
+        "type": "object",
+        "sample_values": [
+          "INR",
+          "USD"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "fcurr",
+        "type": "object",
+        "sample_values": [
+          "INR",
+          "USD"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "tcurr",
+        "type": "object",
+        "sample_values": [
+          "USD",
+          "INR"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "gdatu",
+        "type": "object",
+        "sample_values": [
+          "2025-03-25 00:00:00",
+          "2025-03-25 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ffact",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "tfact",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "abwct",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 2
+      },
+      {
+        "name": "abwga",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 2
+      }
+    ]
+  },
+  "tcurr": {
+    "source_file": "TCURR.xlsx",
+    "row_count": 2,
+    "columns": [
+      {
+        "name": "mandt",
+        "type": "int64",
+        "sample_values": [
+          "300",
+          "300"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "kurst",
+        "type": "object",
+        "sample_values": [
+          "INR",
+          "USD"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "fcurr",
+        "type": "object",
+        "sample_values": [
+          "INR",
+          "USD"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "tcurr",
+        "type": "object",
+        "sample_values": [
+          "USD",
+          "INR"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "gdatu",
+        "type": "object",
+        "sample_values": [
+          "2025-03-25 00:00:00",
+          "2025-03-25 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ukurs",
+        "type": "float64",
+        "sample_values": [
+          "85.72",
+          "0.012"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ffact",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "tfact",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      }
+    ]
+  },
+  "tcurx": {
+    "source_file": "TCURX.xlsx",
+    "row_count": 2,
+    "columns": [
+      {
+        "name": "currkey",
+        "type": "object",
+        "sample_values": [
+          "INR",
+          "USD"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "currdec",
+        "type": "int64",
+        "sample_values": [
+          "2",
+          "2"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "celonis_change_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2025-03-26 08:12:21.005000",
+          "2025-03-26 08:12:21.005000"
+        ],
+        "null_count": 0
+      }
+    ]
+  },
+  "vim_header": {
+    "source_file": "VIM header.xlsx",
+    "row_count": 140,
+    "columns": [
+      {
+        "name": "casekey",
+        "type": "object",
+        "sample_values": [
+          "300V41130634800003",
+          "300V41130634800003",
+          "300V41130634800003"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "mandt",
+        "type": "int64",
+        "sample_values": [
+          "300",
+          "300",
+          "300"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ebeln",
+        "type": "object",
+        "sample_values": [
+          "V411306348",
+          "V411306348",
+          "V411306348"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ebelp",
+        "type": "int64",
+        "sample_values": [
+          "3",
+          "3",
+          "3"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "activityen",
+        "type": "object",
+        "sample_values": [
+          "Invoice Exception End",
+          "Invoice Exception Start",
+          "Invoice moved out of VIM"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "eventtime",
+        "type": "object",
+        "sample_values": [
+          "2023-10-08T00:00:01",
+          "2023-10-07T00:00:01",
+          "2023-10-09T00:00:01"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "sorting",
+        "type": "int64",
+        "sample_values": [
+          "15",
+          "10",
+          "100"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "username",
+        "type": "object",
+        "sample_values": [
+          "H_BATCH",
+          "H_BATCH",
+          "H_BATCH"
+        ],
+        "null_count": 116
+      },
+      {
+        "name": "usertype",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 140
+      },
+      {
+        "name": "changedtable",
+        "type": "object",
+        "sample_values": [
+          "VIM",
+          "VIM",
+          "VIM"
+        ],
+        "null_count": 128
+      },
+      {
+        "name": "changedtabletexten",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 140
+      },
+      {
+        "name": "changedfieldtextde",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 140
+      },
+      {
+        "name": "changedfieldtexten",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 140
+      },
+      {
+        "name": "changedfield",
+        "type": "object",
+        "sample_values": [
+          "MENGE",
+          "MENGE",
+          "MENGE"
+        ],
+        "null_count": 136
+      },
+      {
+        "name": "changedfrom",
+        "type": "float64",
+        "sample_values": [
+          "20083.0",
+          "20083.0",
+          "20083.0"
+        ],
+        "null_count": 136
+      },
+      {
+        "name": "changedto",
+        "type": "float64",
+        "sample_values": [
+          "30083.0",
+          "30083.0",
+          "30083.0"
+        ],
+        "null_count": 136
+      },
+      {
+        "name": "changedfromfloat",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 140
+      },
+      {
+        "name": "transactioncode",
+        "type": "object",
+        "sample_values": [
+          "ME22N",
+          "ME22N",
+          "ME22N"
+        ],
+        "null_count": 136
+      }
+    ]
+  }
+}
