@@ -18,7 +18,9 @@ SAP_RELATIONSHIPS = [
     {"from": "lfa1", "to": "ap_bseg", "join_on": {"left": "lifnr", "right": "supplier_number"}, "description": "Vendor Master → AP Invoice line items"},
     {"from": "lfa1", "to": "ap_bseg_open", "join_on": {"left": "lifnr", "right": "supplier_number"}, "description": "Vendor Master → AP Open Items"},
     {"from": "ekko", "to": "p2p_cdhdr_cdpos", "join_on": {"left": "ebeln", "right": "objectid"}, "description": "Purchase Order → Change Documents"},
-    {"from": "ekpo", "to": "vim_header", "join_on": {"left": ["ebeln", "ebelp"], "right": ["ebeln", "ebelp"]}, "description": "PO line items → VIM (Invoice Management) events"},
+    {"from": "ekpo", "to": "vim_head", "join_on": {"left": "ebeln", "right": "ebeln"}, "description": "PO line items → VIM Invoice Master (document header, status, vendor, payment terms)"},
+    {"from": "lfa1", "to": "vim_head", "join_on": {"left": "lifnr", "right": "lifnr"}, "description": "Vendor Master → VIM Invoice Master"},
+    {"from": "ap_bkpf", "to": "vim_head", "join_on": {"left": ["belnr", "bukrs", "gjahr"], "right": ["belnr", "bukrs", "gjahr"]}, "description": "AP Invoice Header → VIM Invoice Master"},
     {"from": "tcurr", "to": "tcurf", "join_on": {"left": ["kurst", "fcurr", "tcurr", "gdatu"], "right": ["kurst", "fcurr", "tcurr", "gdatu"]}, "description": "Exchange rates → conversion factors"},
 ]
 
@@ -43,7 +45,7 @@ def build_schema_context() -> str:
         "ap_bseg_open": "AP Open Items - Currently open/unpaid AP line items",
         "ap_rseg": "Invoice Verification - Links invoices to PO items for 3-way matching",
         "p2p_cdhdr_cdpos": "Change Documents - Tracks field-level changes on SAP objects (POs, vendors etc.)",
-        "vim_header": "VIM Events - Vendor Invoice Management event log (workflow steps, changes)",
+        "vim_head": "VIM Invoice Master - Vendor Invoice Management document headers (status, vendor, PO link, payment terms, currency, scan/index/archive dates)",
         "tcurr": "Exchange Rates - Currency exchange rate table",
         "tcurf": "Exchange Rate Factors - Conversion factors for exchange rates",
         "tcurx": "Currency Decimals - Number of decimal places per currency",

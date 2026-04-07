@@ -3401,20 +3401,10 @@
       }
     ]
   },
-  "vim_header": {
-    "source_file": "VIM header.xlsx",
-    "row_count": 140,
+  "vim_head": {
+    "source_file": "VIM_HEAD.xlsx",
+    "row_count": 11,
     "columns": [
-      {
-        "name": "casekey",
-        "type": "object",
-        "sample_values": [
-          "300V41130634800003",
-          "300V41130634800003",
-          "300V41130634800003"
-        ],
-        "null_count": 0
-      },
       {
         "name": "mandt",
         "type": "int64",
@@ -3426,144 +3416,358 @@
         "null_count": 0
       },
       {
-        "name": "ebeln",
-        "type": "object",
-        "sample_values": [
-          "V411306348",
-          "V411306348",
-          "V411306348"
-        ],
-        "null_count": 0
-      },
-      {
-        "name": "ebelp",
+        "name": "docid",
         "type": "int64",
         "sample_values": [
-          "3",
-          "3",
-          "3"
+          "1162103",
+          "1162104",
+          "1162105"
         ],
         "null_count": 0
       },
       {
-        "name": "activityen",
+        "name": "doctype",
         "type": "object",
         "sample_values": [
-          "Invoice Exception End",
-          "Invoice Exception Start",
-          "Invoice moved out of VIM"
+          "VIMS_4321S",
+          "VIMS_4321S",
+          "VIMS_4321S"
         ],
         "null_count": 0
       },
       {
-        "name": "eventtime",
+        "name": "archiv_id",
         "type": "object",
         "sample_values": [
-          "2023-10-08T00:00:01",
-          "2023-10-07T00:00:01",
-          "2023-10-09T00:00:01"
+          "P2",
+          "P2",
+          "P2"
         ],
         "null_count": 0
       },
       {
-        "name": "sorting",
+        "name": "edi_docnum",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "archive_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-09-08 00:00:00",
+          "2023-06-25 00:00:00",
+          "2023-06-10 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "archive_user",
+        "type": "object",
+        "sample_values": [
+          "VIMS_USR",
+          "VIMS_USR",
+          "VIMS_USR"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "scan_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-09-03 00:00:00",
+          "2023-06-10 00:00:00",
+          "2023-05-16 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "scan_time",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "1970-01-01 01:13:05",
+          "1970-01-01 01:13:05",
+          "1970-01-01 01:14:05"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "scan_user",
+        "type": "object",
+        "sample_values": [
+          "VIMS_USR",
+          "VIMS_USR",
+          "VIMS_USR"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "index_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-09-12 00:00:00",
+          "2023-07-10 00:00:00",
+          "2023-06-28 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "index_time",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "1970-01-01 05:14:01",
+          "1970-01-01 05:14:04",
+          "1970-01-01 05:15:28"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "index_user",
+        "type": "object",
+        "sample_values": [
+          "STCRTR05",
+          "STCRTR05",
+          "STCRTR05"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "change_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2023-10-26 00:00:00",
+          "2023-10-26 00:00:00",
+          "2023-10-26 00:00:00"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "change_time",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "1970-01-01 09:25:42",
+          "1970-01-01 09:23:27",
+          "1970-01-01 09:19:16"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "change_user",
+        "type": "object",
+        "sample_values": [
+          "SAP_WFRT",
+          "SAP_WFRT",
+          "SAP_WFRT"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bus_objtype",
+        "type": "object",
+        "sample_values": [
+          "BKPF",
+          "BKPF",
+          "BKPF"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bus_objkey",
+        "type": "object",
+        "sample_values": [
+          "AC3357006560032023",
+          "AC3357008605192023",
+          "AC3357003500682023"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "status",
         "type": "int64",
         "sample_values": [
           "15",
-          "10",
-          "100"
+          "15",
+          "15"
         ],
         "null_count": 0
       },
       {
-        "name": "username",
+        "name": "curr_role",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 11
+      },
+      {
+        "name": "curr_proc_type",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "checkrule",
         "type": "object",
         "sample_values": [
-          "H_BATCH",
-          "H_BATCH",
-          "H_BATCH"
+          "X",
+          "X",
+          "X"
         ],
-        "null_count": 116
+        "null_count": 0
       },
       {
-        "name": "usertype",
-        "type": "float64",
-        "sample_values": [],
-        "null_count": 140
-      },
-      {
-        "name": "changedtable",
+        "name": "bukrs",
         "type": "object",
         "sample_values": [
-          "VIM",
-          "VIM",
-          "VIM"
+          "AC33",
+          "AC33",
+          "AC33"
         ],
-        "null_count": 128
+        "null_count": 0
       },
       {
-        "name": "changedtabletexten",
-        "type": "float64",
-        "sample_values": [],
-        "null_count": 140
+        "name": "belnr",
+        "type": "int64",
+        "sample_values": [
+          "5700656003",
+          "5700860519",
+          "5700350068"
+        ],
+        "null_count": 0
       },
       {
-        "name": "changedfieldtextde",
-        "type": "float64",
-        "sample_values": [],
-        "null_count": 140
+        "name": "gjahr",
+        "type": "int64",
+        "sample_values": [
+          "2023",
+          "2023",
+          "2023"
+        ],
+        "null_count": 0
       },
       {
-        "name": "changedfieldtexten",
-        "type": "float64",
-        "sample_values": [],
-        "null_count": 140
-      },
-      {
-        "name": "changedfield",
+        "name": "blart",
         "type": "object",
         "sample_values": [
-          "MENGE",
-          "MENGE",
-          "MENGE"
+          "KR",
+          "KR",
+          "KR"
         ],
-        "null_count": 136
+        "null_count": 0
       },
       {
-        "name": "changedfrom",
-        "type": "float64",
-        "sample_values": [
-          "20083.0",
-          "20083.0",
-          "20083.0"
-        ],
-        "null_count": 136
-      },
-      {
-        "name": "changedto",
-        "type": "float64",
-        "sample_values": [
-          "30083.0",
-          "30083.0",
-          "30083.0"
-        ],
-        "null_count": 136
-      },
-      {
-        "name": "changedfromfloat",
-        "type": "float64",
-        "sample_values": [],
-        "null_count": 140
-      },
-      {
-        "name": "transactioncode",
+        "name": "waers",
         "type": "object",
         "sample_values": [
-          "ME22N",
-          "ME22N",
-          "ME22N"
+          "CAD",
+          "CAD",
+          "CAD"
         ],
-        "null_count": 136
+        "null_count": 0
+      },
+      {
+        "name": "lifnr",
+        "type": "int64",
+        "sample_values": [
+          "7003204990",
+          "7000015271",
+          "7003204990"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "ebeln",
+        "type": "object",
+        "sample_values": [
+          "V411586076",
+          "V411506542",
+          "4800033282"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "requisitioner",
+        "type": "int64",
+        "sample_values": [
+          "80166059",
+          "80166059",
+          "80166059"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "werks",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 11
+      },
+      {
+        "name": "wmwst",
+        "type": "int64",
+        "sample_values": [
+          "0",
+          "0",
+          "0"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "bktxt",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 11
+      },
+      {
+        "name": "sgtxt",
+        "type": "float64",
+        "sample_values": [],
+        "null_count": 11
+      },
+      {
+        "name": "prority_flag",
+        "type": "int64",
+        "sample_values": [
+          "5",
+          "5",
+          "5"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "pymnt_terms",
+        "type": "object",
+        "sample_values": [
+          "NT60",
+          "NT60",
+          "NT60"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "land1",
+        "type": "object",
+        "sample_values": [
+          "CA",
+          "CA",
+          "CA"
+        ],
+        "null_count": 0
+      },
+      {
+        "name": "celonis_change_date",
+        "type": "datetime64[ns]",
+        "sample_values": [
+          "2024-04-17 14:38:16.459000",
+          "2024-04-17 14:38:16.459000",
+          "2024-04-17 14:38:16.459000"
+        ],
+        "null_count": 0
       }
     ]
   }
